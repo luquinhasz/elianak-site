@@ -1,0 +1,1830 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eliana K — Micropigmentação & Estética | Ribeirão Preto, Moema, Itaim Bibi</title>
+  <meta name="description" content="Especialista em micropigmentação, sobrancelhas e estética facial. 15 anos de experiência, 365 avaliações 5★. Agende sua avaliação gratuita.">
+  <meta property="og:title" content="Eliana K — Micropigmentação & Estética">
+  <meta property="og:description" content="Resultado natural. Confiança real. 15 anos de precisão.">
+  <meta property="og:image" content="https://inforempresa.com.br/elianak/_assets/media/4e37ac024a61263a8863c533d69bc12c.png">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <style>
+    /* ===== DESIGN SYSTEM ===== */
+    :root {
+      --color-bg: #0a0a0a;
+      --color-bg-alt: #0f0f0f;
+      --color-bg-card: #1a1a1a;
+      --color-gold: #c9a84c;
+      --color-gold-light: #f0d080;
+      --color-gold-border: rgba(201,168,76,0.2);
+      --color-gold-glow: rgba(201,168,76,0.08);
+      --color-text: #f5f0e8;
+      --color-text-muted: rgba(255,255,255,0.55);
+      --color-text-dim: rgba(255,255,255,0.35);
+      --font: 'Lato', sans-serif;
+      --radius: 2px;
+      --transition: 250ms ease;
+      --max-width: 1200px;
+      --section-padding: 100px 40px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      background: var(--color-bg);
+      color: var(--color-text);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+      color: #0a0a0a;
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 15px 42px;
+      border-radius: var(--radius);
+      transition: opacity var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+    .btn-gold:hover { opacity: 0.85; }
+
+    .btn-outline {
+      display: inline-block;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.3);
+      color: rgba(255,255,255,0.8);
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 15px 32px;
+      border-radius: var(--radius);
+      transition: border-color var(--transition), color var(--transition);
+      cursor: pointer;
+    }
+    .btn-outline:hover { border-color: rgba(255,255,255,0.6); color: #fff; }
+
+    /* Animação de entrada via IntersectionObserver */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .fade-in-delay-1 { transition-delay: 0.1s; }
+    .fade-in-delay-2 { transition-delay: 0.2s; }
+    .fade-in-delay-3 { transition-delay: 0.3s; }
+    .fade-in-delay-4 { transition-delay: 0.4s; }
+
+    /* ===== NAV ===== */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background var(--transition), padding var(--transition);
+    }
+    .nav.scrolled {
+      background: rgba(10,10,10,0.95);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      padding: 14px 40px;
+      border-bottom: 1px solid var(--color-gold-border);
+    }
+    .nav-logo {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-text);
+    }
+    .nav-logo span { color: var(--color-gold); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      transition: color var(--transition);
+    }
+    .nav-links a:hover { color: var(--color-text); }
+    .nav-cta {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+      color: #0a0a0a;
+      padding: 8px 20px;
+      border-radius: var(--radius);
+      transition: opacity var(--transition);
+    }
+    .nav-cta:hover { opacity: 0.85; color: #0a0a0a; }
+
+    /* Nav hamburger mobile */
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--color-text);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    @media (max-width: 768px) {
+      .nav { padding: 16px 20px; }
+      .nav.scrolled { padding: 12px 20px; }
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(10,10,10,0.97);
+        padding: 24px 20px;
+        gap: 20px;
+        border-bottom: 1px solid var(--color-gold-border);
+      }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 620px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+    }
+    .hero-bg img {
+      width: 100%;
+      height: 110%;
+      object-fit: cover;
+      object-position: center 30%;
+      will-change: transform;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.52) 40%, rgba(0,0,0,0.88) 100%),
+        rgba(0,0,0,0.30);
+    }
+    .hero-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 15% 65%, rgba(201,168,76,0.09) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: space-between;
+      padding: 0;
+    }
+    .hero-center {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 40px 40px;
+    }
+    .hero-eyebrow {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--color-text-dim);
+      margin-bottom: 22px;
+    }
+    .hero-headline {
+      font-size: clamp(48px, 9vw, 88px);
+      font-weight: 900;
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+    .hero-headline-line {
+      display: block;
+      transform: translateY(100%);
+      opacity: 0;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+    }
+    .hero-headline-line.visible {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .hero-headline-line:nth-child(2) {
+      transition-delay: 0.12s;
+    }
+    .hero-headline .gold { color: var(--color-gold); }
+    .hero-sub {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 36px;
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .hero-scroll {
+      position: absolute;
+      bottom: 110px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      z-index: 3;
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+    .hero-scroll span {
+      font-size: 8px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--color-text-dim);
+    }
+    .hero-scroll-line {
+      width: 1px;
+      height: 32px;
+      background: linear-gradient(to bottom, var(--color-gold), transparent);
+    }
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 0.4; transform: translateX(-50%) translateY(0); }
+      50% { opacity: 0.8; transform: translateX(-50%) translateY(6px); }
+    }
+    .hero-proof {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid rgba(201,168,76,0.15);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0;
+      flex-wrap: wrap;
+    }
+    .hero-proof-item {
+      text-align: center;
+      padding: 0 30px;
+    }
+    .hero-proof-item .num {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--color-gold);
+      line-height: 1;
+    }
+    .hero-proof-item .label {
+      font-size: 8px;
+      font-weight: 400;
+      color: var(--color-text-dim);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+    .hero-divider {
+      width: 1px;
+      height: 32px;
+      background: var(--color-gold-border);
+      flex-shrink: 0;
+    }
+    @media (max-width: 768px) {
+      .hero-center { padding: 80px 20px 30px; }
+      .hero-proof { padding: 16px 20px; gap: 0; }
+      .hero-proof-item { padding: 0 16px; }
+      .hero-proof-item .num { font-size: 18px; }
+      .hero-scroll { display: none; }
+      .hero-divider { display: none; }
+    }
+
+    /* ===== DOR / IDENTIFICAÇÃO ===== */
+    .dor {
+      background: var(--color-bg-alt);
+      padding: var(--section-padding);
+      text-align: center;
+    }
+    .dor-inner {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .section-label {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      border: 1px solid var(--color-gold-border);
+      padding: 5px 16px;
+      border-radius: var(--radius);
+      margin-bottom: 32px;
+    }
+    .dor-headline {
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--color-text);
+      margin-bottom: 24px;
+    }
+    .dor-headline .gold { color: var(--color-gold); }
+    .dor-text {
+      font-size: 16px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .dor-questions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 36px 0;
+    }
+    .dor-question {
+      background: var(--color-bg-card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 4px;
+      padding: 16px 24px;
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.5;
+      transition: border-color var(--transition);
+      text-align: left;
+    }
+    .dor-question:hover { border-color: var(--color-gold-border); }
+    .dor-question strong { color: var(--color-text); font-weight: 700; }
+    @media (max-width: 768px) {
+      .dor { padding: 70px 20px; }
+    }
+
+    /* ===== CARRO-CHEFE ===== */
+    .carroChefe {
+      background: var(--color-bg);
+      padding: var(--section-padding);
+    }
+    .carroChefe-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .carroChefe-media {
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .carroChefe-media img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      border-radius: 4px;
+      filter: brightness(0.9);
+      transition: filter var(--transition);
+    }
+    .carroChefe-media:hover img { filter: brightness(1); }
+    .carroChefe-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+      color: #0a0a0a;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: var(--radius);
+    }
+    .carroChefe-content { display: flex; flex-direction: column; gap: 32px; }
+    .carroChefe-triade {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .carroChefe-passo {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .carroChefe-passo-icon {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid var(--color-gold-border);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-gold);
+    }
+    .carroChefe-passo-titulo {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 4px;
+    }
+    .carroChefe-passo-desc {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+    .carroChefe-prazo {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 24px;
+      background: var(--color-bg-card);
+      border: 1px solid var(--color-gold-border);
+      border-radius: 4px;
+    }
+    .carroChefe-prazo .num {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--color-gold);
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .carroChefe-prazo .desc {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.5;
+    }
+    @media (max-width: 900px) {
+      .carroChefe-inner { grid-template-columns: 1fr; gap: 40px; }
+      .carroChefe-media img { height: 300px; }
+      .carroChefe { padding: 70px 20px; }
+    }
+
+    /* ===== QUEM É ELIANA ===== */
+    .sobre {
+      background: var(--color-bg-alt);
+      padding: var(--section-padding);
+    }
+    .sobre-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .sobre-foto {
+      position: relative;
+    }
+    .sobre-foto img {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 4px;
+      filter: brightness(0.92) saturate(0.9);
+    }
+    .sobre-foto::after {
+      content: '';
+      position: absolute;
+      inset: 12px -12px -12px 12px;
+      border: 1px solid var(--color-gold-border);
+      border-radius: 4px;
+      z-index: -1;
+    }
+    .sobre-content { display: flex; flex-direction: column; gap: 24px; }
+    .sobre-headline {
+      font-size: clamp(28px, 3.5vw, 42px);
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--color-text);
+    }
+    .sobre-headline .gold { color: var(--color-gold); }
+    .sobre-bio {
+      font-size: 16px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+    }
+    .sobre-bio strong { color: var(--color-text); font-weight: 400; }
+    .sobre-quote {
+      border-left: 2px solid var(--color-gold);
+      padding-left: 20px;
+      font-size: 17px;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+    }
+    .sobre-credentials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .sobre-credential {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--color-gold);
+      border: 1px solid var(--color-gold-border);
+      padding: 5px 14px;
+      border-radius: var(--radius);
+    }
+    @media (max-width: 900px) {
+      .sobre-inner { grid-template-columns: 1fr; gap: 40px; }
+      .sobre-foto img { height: 380px; }
+      .sobre-foto::after { display: none; }
+      .sobre { padding: 70px 20px; }
+    }
+
+    /* ===== SERVIÇOS ===== */
+    .servicos {
+      background: var(--color-bg);
+      padding: var(--section-padding);
+    }
+    .servicos-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .section-title {
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--color-text);
+      margin-top: 16px;
+    }
+    .section-title .gold { color: var(--color-gold); }
+    .section-sub {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      margin-top: 12px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.7;
+    }
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+    .servico-card {
+      background: var(--color-bg-card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: border-color var(--transition), transform var(--transition);
+    }
+    .servico-card:hover {
+      border-color: var(--color-gold-border);
+      transform: translateY(-4px);
+    }
+    .servico-card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.85) saturate(0.9);
+      transition: filter var(--transition), transform 0.4s ease;
+    }
+    .servico-card:hover .servico-card-img {
+      filter: brightness(1) saturate(1);
+      transform: scale(1.03);
+    }
+    .servico-card-body {
+      padding: 22px 20px 24px;
+    }
+    .servico-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(201,168,76,0.1);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      color: var(--color-gold);
+    }
+    .servico-nome {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-text);
+      margin-bottom: 12px;
+    }
+    .servico-lista {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .servico-lista li {
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.4;
+      padding-left: 12px;
+      position: relative;
+    }
+    .servico-lista li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--color-gold);
+      opacity: 0.5;
+    }
+    .servicos-cta {
+      text-align: center;
+      margin-top: 48px;
+    }
+    .servicos-cta p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      margin-bottom: 20px;
+    }
+    @media (max-width: 1100px) {
+      .servicos-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .servicos-grid { grid-template-columns: repeat(2, 1fr); }
+      .servicos { padding: 70px 20px; }
+      .section-header { margin-bottom: 40px; }
+    }
+    @media (max-width: 480px) {
+      .servicos-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ===== DEPOIMENTOS ===== */
+    .depoimentos {
+      background: var(--color-bg-alt);
+      padding: var(--section-padding);
+      overflow: hidden;
+    }
+    .depoimentos-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .depoimentos-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 48px;
+    }
+    .depoimentos-badge-text {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+    }
+    .depoimentos-badge-stars {
+      font-size: 16px;
+      color: var(--color-gold);
+      letter-spacing: 2px;
+    }
+    .carrossel-wrap { position: relative; }
+    .carrossel {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .depo-card {
+      background: var(--color-bg-card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 4px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: border-color var(--transition);
+    }
+    .depo-card:hover { border-color: var(--color-gold-border); }
+    .depo-stars { color: var(--color-gold); font-size: 14px; letter-spacing: 2px; }
+    .depo-quote {
+      font-size: 15px;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+      flex: 1;
+    }
+    .depo-destaque {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-gold);
+      font-style: normal;
+    }
+    .depo-author {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--color-text-dim);
+      letter-spacing: 0.06em;
+    }
+    .carrossel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 32px;
+    }
+    .carrossel-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition);
+      border: none;
+      padding: 0;
+    }
+    .carrossel-dot.active {
+      background: var(--color-gold);
+      transform: scale(1.3);
+    }
+    @media (max-width: 1000px) {
+      .carrossel { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .carrossel { grid-template-columns: 1fr; }
+      .depoimentos { padding: 70px 20px; }
+    }
+
+    /* ===== COMO FUNCIONA ===== */
+    .comoFunciona {
+      background: var(--color-bg);
+      padding: var(--section-padding);
+    }
+    .comoFunciona-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .passos {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      gap: 0;
+      align-items: start;
+      margin-top: 60px;
+    }
+    .passo {
+      text-align: center;
+      padding: 0 20px;
+    }
+    .passo-num {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid var(--color-gold-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--color-gold);
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .passo:hover .passo-num {
+      background: rgba(201,168,76,0.2);
+      border-color: var(--color-gold);
+    }
+    .passo-titulo {
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-text);
+      margin-bottom: 10px;
+    }
+    .passo-desc {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+    .passo-connector {
+      align-self: center;
+      margin-top: 28px;
+      padding: 0 8px;
+      display: flex;
+      align-items: center;
+    }
+    .passo-connector-line {
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--color-gold), transparent);
+      opacity: 0;
+      transform: scaleX(0);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+      transform-origin: left;
+    }
+    .passo-connector-line.visible {
+      opacity: 0.5;
+      transform: scaleX(1);
+    }
+    .comoFunciona-cta {
+      text-align: center;
+      margin-top: 56px;
+    }
+    @media (max-width: 768px) {
+      .passos { grid-template-columns: 1fr; }
+      .passo-connector { display: none; }
+      .passo { padding: 20px; border-left: 2px solid var(--color-gold-border); text-align: left; }
+      .passo-num { margin: 0 0 12px; }
+      .comoFunciona { padding: 70px 20px; }
+    }
+
+    /* ===== CTA FINAL ===== */
+    .ctaFinal {
+      background: var(--color-bg-alt);
+      padding: var(--section-padding);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .ctaFinal::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center 40%, rgba(201,168,76,0.18) 0%, rgba(201,168,76,0.06) 40%, transparent 70%);
+      pointer-events: none;
+    }
+    .ctaFinal::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1px;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, rgba(201,168,76,0.4));
+      pointer-events: none;
+    }
+    .ctaFinal-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .ctaFinal-headline {
+      font-size: clamp(28px, 4.5vw, 52px);
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--color-text);
+    }
+    .ctaFinal-headline .gold { color: var(--color-gold); }
+    .ctaFinal-sub {
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+    }
+    .ctaFinal-horario {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--color-text-dim);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 8px 20px;
+      border-radius: var(--radius);
+      letter-spacing: 0.06em;
+    }
+    .ctaFinal-enderecos {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 8px;
+    }
+    .ctaFinal-endereco { text-align: center; }
+    .ctaFinal-endereco strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 4px;
+    }
+    .ctaFinal-endereco span {
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--color-text-dim);
+      line-height: 1.5;
+    }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: #fff;
+      font-family: var(--font);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      border-radius: var(--radius);
+      transition: background var(--transition);
+    }
+    .btn-whatsapp:hover { background: #1ebe5b; color: #fff; }
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #050505;
+      border-top: 1px solid var(--color-gold-border);
+      padding: 40px;
+    }
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-logo {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-text);
+    }
+    .footer-logo span { color: var(--color-gold); }
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      font-size: 11px;
+      font-weight: 300;
+      color: var(--color-text-dim);
+      letter-spacing: 0.06em;
+      transition: color var(--transition);
+    }
+    .footer-links a:hover { color: var(--color-gold); }
+    .footer-copy {
+      font-size: 11px;
+      color: var(--color-text-dim);
+      font-weight: 300;
+    }
+    @media (max-width: 768px) {
+      .ctaFinal { padding: 70px 20px; }
+      .ctaFinal-enderecos { flex-direction: column; gap: 16px; }
+      .footer { padding: 32px 20px; }
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+    /* ===== WHATSAPP FLUTUANTE ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .whatsapp-float.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .whatsapp-float-tooltip {
+      background: #1a1a1a;
+      color: #f5f0e8;
+      font-size: 12px;
+      font-weight: 400;
+      padding: 7px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.1);
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(10px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      pointer-events: none;
+    }
+    .whatsapp-float:hover .whatsapp-float-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .whatsapp-float-btn {
+      width: 58px;
+      height: 58px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      transition: background 250ms ease, transform 250ms ease;
+      animation: waPulse 2.5s ease-in-out infinite;
+    }
+    .whatsapp-float-btn:hover {
+      background: #1ebe5b;
+      transform: scale(1.08);
+      animation: none;
+    }
+    @keyframes waPulse {
+      0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.35); }
+      50% { box-shadow: 0 4px 32px rgba(37,211,102,0.55), 0 0 0 8px rgba(37,211,102,0.1); }
+    }
+    @media (max-width: 768px) {
+      .whatsapp-float { bottom: 20px; right: 16px; }
+      .whatsapp-float-btn { width: 52px; height: 52px; }
+    }
+
+    /* ===== GALERIA ===== */
+    .galeria {
+      background: var(--color-bg-alt);
+      padding: var(--section-padding);
+    }
+    .galeria-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: auto auto;
+      gap: 12px;
+      margin-top: 48px;
+    }
+    .galeria-item {
+      overflow: hidden;
+      border-radius: 4px;
+      position: relative;
+      cursor: pointer;
+    }
+    .galeria-item:first-child {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+    .galeria-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      min-height: 200px;
+      filter: brightness(0.9) saturate(0.85);
+      transition: filter 0.4s ease, transform 0.4s ease;
+    }
+    .galeria-item:first-child img { min-height: 420px; }
+    .galeria-item:hover img {
+      filter: brightness(1) saturate(1);
+      transform: scale(1.04);
+    }
+    .galeria-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(201,168,76,0);
+      transition: background 0.4s ease;
+      pointer-events: none;
+    }
+    .galeria-item:hover::after {
+      background: rgba(201,168,76,0.08);
+    }
+    .galeria-item-1 { transition-delay: 0s; }
+    .galeria-item-2 { transition-delay: 0.08s; }
+    .galeria-item-3 { transition-delay: 0.16s; }
+    .galeria-item-4 { transition-delay: 0.24s; }
+    .galeria-item-5 { transition-delay: 0.32s; }
+    .galeria-cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .galeria-cta p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--color-text-muted);
+      margin-bottom: 20px;
+    }
+    @media (max-width: 900px) {
+      .galeria-grid { grid-template-columns: repeat(2, 1fr); }
+      .galeria-item:first-child { grid-column: span 2; grid-row: span 1; }
+      .galeria-item:first-child img { min-height: 260px; }
+      .galeria { padding: 70px 20px; }
+    }
+    @media (max-width: 480px) {
+      .galeria-grid { grid-template-columns: 1fr; }
+      .galeria-item:first-child { grid-column: span 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">ELIANA <span>K</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="nav-cta">Agendar</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="images/hero-sobrancelha.webp" alt="Micropigmentação de sobrancelhas — resultado real Eliana K">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-center">
+        <p class="hero-eyebrow fade-in">Micropigmentação &amp; Estética · Desde 2010</p>
+        <h1 class="hero-headline">
+          <span class="hero-headline-line">SUA MELHOR</span>
+          <span class="hero-headline-line gold">VERSÃO</span>
+        </h1>
+        <p class="hero-sub fade-in fade-in-delay-2">Resultado natural. Confiança real. 15 anos de precisão.</p>
+        <div class="hero-ctas fade-in fade-in-delay-3">
+          <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener noreferrer" class="btn-gold">Agende sua avaliação gratuita</a>
+          <a href="#resultados" class="btn-outline">Ver resultados</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Role para ver</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+
+      <div class="hero-proof">
+        <div class="hero-proof-item fade-in">
+          <div class="num" data-count="365" data-suffix=" avaliações">365 avaliações</div>
+          <div class="label">5.0 ★ · Google</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-proof-item fade-in fade-in-delay-1">
+          <div class="num" data-count="15" data-suffix=" anos">15 anos</div>
+          <div class="label">de experiência</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-proof-item fade-in fade-in-delay-2">
+          <div class="num" data-count="3" data-suffix=" cidades">3 cidades</div>
+          <div class="label">RP · Moema · Itaim</div>
+        </div>
+        <div class="hero-divider"></div>
+        <div class="hero-proof-item fade-in fade-in-delay-3">
+          <div class="num">Intl.</div>
+          <div class="label">formação<br>internacional</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOR / IDENTIFICAÇÃO -->
+  <section class="dor">
+    <div class="dor-inner">
+      <span class="section-label fade-in">Você se identifica?</span>
+      <h2 class="dor-headline fade-in fade-in-delay-1">
+        Suas sobrancelhas não te<br><span class="gold">representam mais?</span>
+      </h2>
+      <p class="dor-text fade-in fade-in-delay-2">
+        A gente sabe o quanto uma sobrancelha fora do lugar pode te incomodar — e o quanto a certa pode mudar tudo. Se você se vê em alguma dessas situações, você está no lugar certo:
+      </p>
+      <div class="dor-questions fade-in fade-in-delay-3">
+        <div class="dor-question">Fez uma micropigmentação que <strong>não ficou como você esperava</strong> — cor errada, formato inadequado, pigmento antigo que manchou?</div>
+        <div class="dor-question">Suas sobrancelhas <strong>não combinam com o seu rosto</strong> ou parecem artificiais demais?</div>
+        <div class="dor-question">Quer resultado <strong>natural e duradouro</strong>, mas tem medo de errar de novo?</div>
+      </div>
+      <p class="dor-text fade-in">
+        A Eliana cuida de cada caso com atenção individual — porque nenhuma sobrancelha é igual à outra, e o seu resultado precisa ser <strong style="color: var(--color-text);">seu</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- CARRO-CHEFE: REMOÇÃO + RECONSTRUÇÃO -->
+  <section class="carroChefe" id="remocao">
+    <div class="carroChefe-inner">
+
+      <div class="carroChefe-media fade-in">
+        <!-- TROCAR: foto real de antes/depois de sobrancelha reconstruída -->
+        <img src="images/carro-chefe.webp" alt="Resultado micropigmentação fio a fio — Eliana K">
+        <div class="carroChefe-badge">Serviço mais procurado</div>
+      </div>
+
+      <div class="carroChefe-content">
+        <div>
+          <span class="section-label fade-in">Especialidade da casa</span>
+          <h2 class="dor-headline fade-in fade-in-delay-1" style="text-align:left;margin-top:16px;">
+            Correção que<br><span class="gold">devolve sua</span><br>confiança
+          </h2>
+          <p class="dor-text fade-in fade-in-delay-2" style="text-align:left;">
+            Cor errada, excesso de camadas, pigmento antigo? A Eliana especializa em devolver naturalidade a sobrancelhas comprometidas — com segurança e resultado.
+          </p>
+        </div>
+
+        <div class="carroChefe-triade">
+          <div class="carroChefe-passo fade-in">
+            <div class="carroChefe-passo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+            </div>
+            <div class="carroChefe-passo-text">
+              <div class="carroChefe-passo-titulo">01 — Remover</div>
+              <div class="carroChefe-passo-desc">Remoção segura do pigmento antigo com laser — sem danificar a pele, preparando o terreno para o novo resultado.</div>
+            </div>
+          </div>
+          <div class="carroChefe-passo fade-in fade-in-delay-1">
+            <div class="carroChefe-passo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="carroChefe-passo-text">
+              <div class="carroChefe-passo-titulo">02 — Recuperar</div>
+              <div class="carroChefe-passo-desc">Cuidado da pele entre as sessões para garantir a saúde do local e o melhor resultado possível na reconstrução.</div>
+            </div>
+          </div>
+          <div class="carroChefe-passo fade-in fade-in-delay-2">
+            <div class="carroChefe-passo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="carroChefe-passo-text">
+              <div class="carroChefe-passo-titulo">03 — Reconstruir</div>
+              <div class="carroChefe-passo-desc">Nova micropigmentação fio a fio, personalizada para o seu rosto — natural, harmônica e exatamente como você sempre quis.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carroChefe-prazo fade-in fade-in-delay-3">
+          <div class="num">~45<br><span style="font-size:14px;">dias</span></div>
+          <div class="desc">Resultado visível já nas primeiras semanas. Processo completo em aproximadamente 45 dias.</div>
+        </div>
+
+        <div class="fade-in">
+          <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Quero%20corrigir%20minhas%20sobrancelhas.%20Podemos%20conversar%3F" target="_blank" rel="noopener noreferrer" class="btn-gold">
+            Quero corrigir minhas sobrancelhas
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUEM É ELIANA -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-inner">
+      <div class="sobre-foto fade-in">
+        <!-- TROCAR: foto profissional da Eliana Caturana -->
+        <img src="images/eliana-portrait.webp" alt="Eliana Caturana — Especialista em Micropigmentação">
+      </div>
+      <div class="sobre-content">
+        <span class="section-label fade-in">Quem é Eliana</span>
+        <h2 class="sobre-headline fade-in fade-in-delay-1">
+          15 anos moldando<br><span class="gold">harmonia facial</span>
+        </h2>
+        <p class="sobre-bio fade-in fade-in-delay-2">
+          Eliana Caturana começou em 2010 com uma convicção: <strong>cada rosto conta uma história única</strong>. Hoje, após 15 anos e especializações nacionais e internacionais, ela une técnica de precisão com visão estética para criar resultados que parecem naturais — porque são pensados especificamente para você.
+        </p>
+        <blockquote class="sobre-quote fade-in fade-in-delay-3">
+          "Não sou só técnica. Entendo o que você quer sentir ao se olhar no espelho — e trabalho até que esse sentimento seja real."
+        </blockquote>
+        <div class="sobre-credentials fade-in">
+          <span class="sobre-credential">15 anos de atuação</span>
+          <span class="sobre-credential">Formação Internacional</span>
+          <span class="sobre-credential">Harmonia Facial</span>
+          <span class="sobre-credential">Remoção a Laser</span>
+          <span class="sobre-credential">365 avaliações 5★</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="servicos-inner">
+      <div class="section-header">
+        <span class="section-label fade-in">O que fazemos</span>
+        <h2 class="section-title fade-in fade-in-delay-1">Serviços para realçar<br><span class="gold">cada detalhe seu</span></h2>
+        <p class="section-sub fade-in fade-in-delay-2">Do design de sobrancelhas à estética facial completa — cada procedimento pensado para o seu rosto e para o seu momento.</p>
+      </div>
+      <div class="servicos-grid">
+        <div class="servico-card fade-in">
+          <img src="images/resultado-07.webp" alt="Micropigmentação e design de sobrancelhas" class="servico-card-img" loading="lazy">
+          <div class="servico-card-body">
+            <div class="servico-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div class="servico-nome">Sobrancelhas</div>
+            <ul class="servico-lista">
+              <li>Design personalizado</li>
+              <li>Micropig. Fio a Fio</li>
+              <li>Micropig. Shadow</li>
+              <li>Brow Lamination</li>
+              <li>Spa da Sobrancelha</li>
+              <li>Henna e Tintura</li>
+            </ul>
+          </div>
+        </div>
+        <div class="servico-card fade-in fade-in-delay-1">
+          <img src="images/resultado-09.webp" alt="Extensão e volume de cílios" class="servico-card-img" loading="lazy">
+          <div class="servico-card-body">
+            <div class="servico-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="2.5"/></svg>
+            </div>
+            <div class="servico-nome">Cílios</div>
+            <ul class="servico-lista">
+              <li>Extensão de cílios</li>
+              <li>Volume natural</li>
+              <li>Cílios em Tela</li>
+            </ul>
+          </div>
+        </div>
+        <div class="servico-card fade-in fade-in-delay-2">
+          <img src="images/resultado-05.webp" alt="Micropigmentação labial" class="servico-card-img" loading="lazy">
+          <div class="servico-card-body">
+            <div class="servico-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-4 0-8-3-8-8s4-8 8-8 8 3 8 8-4 8-8 8z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg>
+            </div>
+            <div class="servico-nome">Lábios</div>
+            <ul class="servico-lista">
+              <li>Micropigmentação labial</li>
+              <li>Realce de cor</li>
+              <li>Definição de contorno</li>
+            </ul>
+          </div>
+        </div>
+        <div class="servico-card fade-in fade-in-delay-3">
+          <img src="images/resultado-08.webp" alt="Delineado e contorno dos olhos" class="servico-card-img" loading="lazy">
+          <div class="servico-card-body">
+            <div class="servico-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div class="servico-nome">Olhos</div>
+            <ul class="servico-lista">
+              <li>Delineado Soft Line</li>
+              <li>Delineado Gatinho</li>
+              <li>Contorno dos olhos</li>
+            </ul>
+          </div>
+        </div>
+        <div class="servico-card fade-in">
+          <img src="images/resultado-02.webp" alt="Estética facial — laser, microagulhamento e mais" class="servico-card-img" loading="lazy">
+          <div class="servico-card-body">
+            <div class="servico-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div class="servico-nome">Estética Facial</div>
+            <ul class="servico-lista">
+              <li>Laser CO₂ Fracionado</li>
+              <li>Blefaroplastia s/ corte</li>
+              <li>Microagulhamento</li>
+              <li>Jato de Plasma</li>
+              <li>Dermaplaning</li>
+              <li>Remoção de Nevos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="servicos-cta fade-in">
+        <p>Não sabe qual procedimento é o certo para você?</p>
+        <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Tenho%20d%C3%BAvidas%20sobre%20qual%20servi%C3%A7o%20%C3%A9%20o%20ideal%20para%20mim." target="_blank" rel="noopener noreferrer" class="btn-gold">
+          Fale com a Eliana
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA DE RESULTADOS -->
+  <section class="galeria">
+    <div class="galeria-inner">
+      <div class="section-header">
+        <span class="section-label fade-in">Resultados reais</span>
+        <h2 class="section-title fade-in fade-in-delay-1">Cada resultado é<br><span class="gold">único como você</span></h2>
+        <p class="section-sub fade-in fade-in-delay-2">Fotos reais de clientes atendidas por Eliana Caturana — sem filtro, sem retoque.</p>
+      </div>
+      <div class="galeria-grid">
+        <div class="galeria-item galeria-item-1 fade-in">
+          <img src="images/galeria-destaque.webp" alt="Resultado micropigmentação fio a fio — Eliana K" loading="lazy">
+        </div>
+        <div class="galeria-item galeria-item-2 fade-in">
+          <img src="images/resultado-03.webp" alt="Resultado sobrancelha fio a fio" loading="lazy">
+        </div>
+        <div class="galeria-item galeria-item-3 fade-in">
+          <img src="images/resultado-04.webp" alt="Resultado design de sobrancelha" loading="lazy">
+        </div>
+        <div class="galeria-item galeria-item-4 fade-in">
+          <img src="images/resultado-06.webp" alt="Resultado micropigmentação labial" loading="lazy">
+        </div>
+        <div class="galeria-item galeria-item-5 fade-in">
+          <img src="images/resultado-10.webp" alt="Resultado estética facial" loading="lazy">
+        </div>
+      </div>
+      <div class="galeria-cta fade-in">
+        <p>Quer ver mais resultados? Fale com a Eliana.</p>
+        <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Gostaria%20de%20ver%20mais%20resultados%20e%20saber%20sobre%20os%20procedimentos." target="_blank" rel="noopener noreferrer" class="btn-gold">Ver mais no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="resultados">
+    <div class="depoimentos-inner">
+      <div class="section-header">
+        <div class="depoimentos-badge fade-in">
+          <span class="depoimentos-badge-stars" aria-hidden="true">★★★★★</span>
+          <span class="depoimentos-badge-text">365 avaliações 5 estrelas no Google</span>
+        </div>
+        <span class="section-label fade-in">O que dizem as clientes</span>
+        <h2 class="section-title fade-in fade-in-delay-1">Resultados que<br><span class="gold">falam por si</span></h2>
+      </div>
+      <div class="carrossel-wrap fade-in">
+        <div class="carrossel" id="carrossel">
+          <div class="depo-card">
+            <div class="depo-stars" aria-hidden="true">★★★★★</div>
+            <p class="depo-quote">"<span class="depo-destaque">Profissional excelente.</span> Confio meus procedimentos a ela há mais de 10 anos. Sempre demonstrou total responsabilidade, atenção aos detalhes e um cuidado impecável em cada atendimento. Transmite segurança, confiança e um alto nível de perfeccionismo, o que faz toda a diferença nos resultados."</p>
+            <div class="depo-author">Júlia L. · Cliente há +10 anos</div>
+          </div>
+          <div class="depo-card">
+            <div class="depo-stars" aria-hidden="true">★★★★★</div>
+            <p class="depo-quote">"Registro aqui minha enorme satisfação com o atendimento. Fui tratado com muito profissionalismo, atenção e carinho. <span class="depo-destaque">O resultado superou minhas expectativas</span>, demonstrando a competência, o cuidado e a dedicação da Eliana em cada detalhe. O ambiente é acolhedor, organizado e transmite total confiança."</p>
+            <div class="depo-author">William N. · Atendimento completo</div>
+          </div>
+          <div class="depo-card">
+            <div class="depo-stars" aria-hidden="true">★★★★★</div>
+            <p class="depo-quote">"Profissional competente e maravilhosa. Me encaixou de última hora numa fim de tarde de sábado e <span class="depo-destaque">fez minha sobrancelha voltar a ser o que era há 9 anos atrás.</span> Ela faz você se sentir bem desde o começo do atendimento. Eficiente — não é à toa que tem nota máxima no Google."</p>
+            <div class="depo-author">Manuela N. · Reconstrução de sobrancelha</div>
+          </div>
+          <div class="depo-card">
+            <div class="depo-stars" aria-hidden="true">★★★★★</div>
+            <p class="depo-quote">"Tinha uma sobrancelha destruída por outra profissional. A Eliana <span class="depo-destaque">transformou completamente</span> — além de fazer a definitiva nos olhos e na boca. O ambiente transmite muita confiança: tudo organizado, acolhedor e profissional."</p>
+            <div class="depo-author">P.S. · Reconstrução + delineado</div>
+          </div>
+        </div>
+        <div class="carrossel-dots" id="carrosselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="comoFunciona">
+    <div class="comoFunciona-inner">
+      <div class="section-header">
+        <span class="section-label fade-in">Simples assim</span>
+        <h2 class="section-title fade-in fade-in-delay-1">Três passos para<br><span class="gold">o resultado que você quer</span></h2>
+        <p class="section-sub fade-in fade-in-delay-2">Sem complicação, sem formulário longo, sem espera.</p>
+      </div>
+      <div class="passos">
+        <div class="passo fade-in">
+          <div class="passo-num">1</div>
+          <div class="passo-titulo">Agende pelo WhatsApp</div>
+          <div class="passo-desc">Manda uma mensagem para a Eliana. Ela responde rápido e você escolhe o melhor horário — sem burocracia.</div>
+        </div>
+        <div class="passo-connector">
+          <div class="passo-connector-line fade-in"></div>
+        </div>
+        <div class="passo fade-in fade-in-delay-1">
+          <div class="passo-num">2</div>
+          <div class="passo-titulo">Avaliação gratuita</div>
+          <div class="passo-desc">Uma conversa personalizada para entender o que você quer, o que combina com o seu rosto e qual o melhor procedimento.</div>
+        </div>
+        <div class="passo-connector">
+          <div class="passo-connector-line fade-in fade-in-delay-1"></div>
+        </div>
+        <div class="passo fade-in fade-in-delay-2">
+          <div class="passo-num">3</div>
+          <div class="passo-titulo">Resultado que dura</div>
+          <div class="passo-desc">Procedimento seguro, natural e duradouro. Você sai com um resultado que te representa de verdade.</div>
+        </div>
+      </div>
+      <div class="comoFunciona-cta fade-in">
+        <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener noreferrer" class="btn-gold">Começar agora — é gratuito</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="ctaFinal">
+    <div class="ctaFinal-inner">
+      <span class="section-label fade-in">Pronta para começar?</span>
+      <h2 class="ctaFinal-headline fade-in fade-in-delay-1">
+        Pronta para se sentir<br><span class="gold">você mesma,</span><br>só que melhor?
+      </h2>
+      <p class="ctaFinal-sub fade-in fade-in-delay-2">
+        A avaliação é gratuita. A Eliana te atende com atenção total e te ajuda a escolher o melhor caminho — sem pressão.
+      </p>
+      <div class="ctaFinal-horario fade-in fade-in-delay-3">
+        Segunda a Sábado · 9h às 20h · Domingo fechado
+      </div>
+      <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener noreferrer" class="btn-whatsapp fade-in">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Agendar pelo WhatsApp
+      </a>
+      <div class="ctaFinal-enderecos fade-in">
+        <div class="ctaFinal-endereco">
+          <strong>Ribeirão Preto</strong>
+          <span>Av. Santa Luzia, 820<br>Seg–Sáb 9h–20h</span>
+        </div>
+        <div class="ctaFinal-endereco">
+          <strong>Moema · SP</strong>
+          <!-- TROCAR: endereço completo da unidade Moema -->
+          <span>Atendimento mediante<br>agendamento</span>
+        </div>
+        <div class="ctaFinal-endereco">
+          <strong>Itaim Bibi · SP</strong>
+          <!-- TROCAR: endereço completo da unidade Itaim Bibi -->
+          <span>Atendimento mediante<br>agendamento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#inicio" class="footer-logo">ELIANA <span>K</span></a>
+      <div class="footer-links">
+        <a href="https://instagram.com/elianakestetica" target="_blank" rel="noopener noreferrer">@elianakestetica</a>
+        <a href="https://wa.me/5516993969731" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:eliana.caturana@gmail.com">eliana.caturana@gmail.com</a>
+      </div>
+      <p class="footer-copy">© 2026 Eliana K Micropigmentação &amp; Estética</p>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <div class="whatsapp-float" id="waFloat">
+    <div class="whatsapp-float-tooltip">Fale com a Eliana</div>
+    <a href="https://wa.me/5516993969731?text=Ol%C3%A1%20Eliana!%20Vi%20seu%20site%20e%20gostaria%20de%20saber%20mais." target="_blank" rel="noopener noreferrer" class="whatsapp-float-btn" aria-label="Fale com a Eliana pelo WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <!-- JS VEM AQUI -->
+  <script>
+    // Hero headline reveal
+    (function() {
+      var lines = document.querySelectorAll('.hero-headline-line');
+      setTimeout(function() {
+        lines.forEach(function(l) { l.classList.add('visible'); });
+      }, 200);
+    })();
+
+    // Hero fade-ins (eyebrow, sub, ctas, proof)
+    document.querySelectorAll('.hero .fade-in').forEach(function(el){ el.classList.add('visible'); });
+
+    // Parallax on hero background
+    (function() {
+      var heroBg = document.querySelector('.hero-bg img');
+      if (!heroBg || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      window.addEventListener('scroll', function() {
+        var scrolled = window.scrollY;
+        if (scrolled < window.innerHeight) {
+          heroBg.style.transform = 'translateY(' + (scrolled * 0.25) + 'px)';
+        }
+      }, { passive: true });
+    })();
+
+    // WhatsApp flutuante — aparece após 2s
+    setTimeout(function() {
+      var waFloat = document.getElementById('waFloat');
+      if (waFloat) waFloat.classList.add('visible');
+    }, 2000);
+
+    // Count-up animation for hero proof numbers
+    function animateCount(el, target, suffix, duration) {
+      var start = 0;
+      var startTime = null;
+      function step(ts) {
+        if (!startTime) startTime = ts;
+        var progress = Math.min((ts - startTime) / duration, 1);
+        var ease = 1 - Math.pow(1 - progress, 3);
+        var val = Math.round(ease * target);
+        el.textContent = val + suffix;
+        if (progress < 1) requestAnimationFrame(step);
+        else el.textContent = target + suffix;
+      }
+      requestAnimationFrame(step);
+    }
+
+    // Scroll animations via IntersectionObserver
+    (function() {
+      if (!window.IntersectionObserver) {
+        document.querySelectorAll('.fade-in').forEach(function(el) { el.classList.add('visible'); });
+        return;
+      }
+
+      // Counter observer for hero proof numbers
+      var proofObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            var items = entry.target.querySelectorAll('.hero-proof-item .num[data-count]');
+            items.forEach(function(el, i) {
+              var target = parseInt(el.getAttribute('data-count'));
+              var suffix = el.getAttribute('data-suffix') || '';
+              setTimeout(function() { animateCount(el, target, suffix, 1200); }, i * 120);
+            });
+            proofObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      var proof = document.querySelector('.hero-proof');
+      if (proof) proofObserver.observe(proof);
+
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      document.querySelectorAll('.fade-in').forEach(function(el) {
+        if (!el.closest('.hero')) {
+          observer.observe(el);
+        }
+      });
+    })();
+
+    // Carrossel de depoimentos
+    (function() {
+      var carrossel = document.getElementById('carrossel');
+      var dotsContainer = document.getElementById('carrosselDots');
+      if (!carrossel) return;
+      var cards = Array.prototype.slice.call(carrossel.querySelectorAll('.depo-card'));
+      var current = 0;
+      var autoplay;
+
+      function getPerView() {
+        if (window.innerWidth <= 600) return 1;
+        if (window.innerWidth <= 1000) return 2;
+        return 4;
+      }
+
+      function totalSlides() {
+        return Math.ceil(cards.length / getPerView());
+      }
+
+      function buildDots() {
+        dotsContainer.innerHTML = '';
+        var total = totalSlides();
+        if (total <= 1) { dotsContainer.style.display = 'none'; return; }
+        dotsContainer.style.display = 'flex';
+        for (var i = 0; i < total; i++) {
+          (function(idx) {
+            var dot = document.createElement('button');
+            dot.className = 'carrossel-dot' + (idx === 0 ? ' active' : '');
+            dot.setAttribute('aria-label', 'Ir para depoimento ' + (idx + 1));
+            dot.addEventListener('click', function() { goTo(idx); resetAutoplay(); });
+            dotsContainer.appendChild(dot);
+          })(i);
+        }
+      }
+
+      function goTo(index) {
+        var pv = getPerView();
+        var total = Math.ceil(cards.length / pv);
+        current = ((index % total) + total) % total;
+        var offset = current * pv;
+        cards.forEach(function(card, i) {
+          card.style.display = (i >= offset && i < offset + pv) ? '' : (pv < 4 ? 'none' : '');
+        });
+        var dots = dotsContainer.querySelectorAll('.carrossel-dot');
+        dots.forEach(function(d, i) { d.classList.toggle('active', i === current); });
+      }
+
+      function resetAutoplay() {
+        clearInterval(autoplay);
+        if (totalSlides() <= 1) return;
+        autoplay = setInterval(function() { goTo(current + 1); }, 5000);
+      }
+
+      function init() {
+        var pv = getPerView();
+        if (pv >= 4) {
+          cards.forEach(function(c) { c.style.display = ''; });
+        } else {
+          cards.forEach(function(c, i) { c.style.display = i < pv ? '' : 'none'; });
+        }
+        buildDots();
+        resetAutoplay();
+      }
+
+      init();
+      var resizeTimer;
+      window.addEventListener('resize', function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() { current = 0; init(); }, 50);
+      });
+    })();
+    // Nav scroll behavior
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+    // Nav mobile toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+    document.querySelectorAll('#navLinks a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
