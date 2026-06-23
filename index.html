@@ -357,10 +357,15 @@
       flex-shrink: 0;
     }
     @media (max-width: 768px) {
-      .hero-center { padding: 80px 20px 30px; }
-      .hero-proof { padding: 16px 20px; gap: 0; }
-      .hero-proof-item { padding: 0 16px; }
-      .hero-proof-item .num { font-size: 18px; }
+      .hero-center { padding: 90px 24px 28px; }
+      .hero-eyebrow { font-size: 9px; letter-spacing: 0.18em; margin-bottom: 16px; }
+      .hero-sub { font-size: 14px; margin-bottom: 28px; }
+      .hero-ctas { flex-direction: column; align-items: center; gap: 10px; }
+      .hero-ctas .btn-gold, .hero-ctas .btn-outline { width: 100%; max-width: 320px; text-align: center; padding: 16px 24px; }
+      .hero-proof { padding: 14px 20px; gap: 0; flex-wrap: nowrap; }
+      .hero-proof-item { padding: 0 12px; flex: 1; }
+      .hero-proof-item .num { font-size: 16px; }
+      .hero-proof-item .label { font-size: 7px; }
       .hero-scroll { display: none; }
       .hero-divider { display: none; }
     }
@@ -425,7 +430,11 @@
     .dor-question:hover { border-color: var(--color-gold-border); }
     .dor-question strong { color: var(--color-text); font-weight: 700; }
     @media (max-width: 768px) {
-      .dor { padding: 70px 20px; }
+      .dor { padding: 60px 20px; }
+      .dor-headline { font-size: clamp(24px, 7vw, 32px); }
+      .dor-text { font-size: 15px; }
+      .dor-question { font-size: 14px; padding: 14px 18px; }
+      .dor-questions { gap: 10px; margin: 28px 0; }
     }
 
     /* ===== CARRO-CHEFE ===== */
@@ -528,9 +537,12 @@
       line-height: 1.5;
     }
     @media (max-width: 900px) {
-      .carroChefe-inner { grid-template-columns: 1fr; gap: 40px; }
-      .carroChefe-media img { height: 300px; }
-      .carroChefe { padding: 70px 20px; }
+      .carroChefe-inner { grid-template-columns: 1fr; gap: 32px; }
+      .carroChefe-media img { height: 260px; }
+      .carroChefe { padding: 60px 20px; }
+      .carroChefe-prazo { padding: 16px 20px; }
+      .carroChefe-prazo .num { font-size: 26px; }
+      .carroChefe-passo-desc { font-size: 13px; }
     }
 
     /* ===== QUEM É ELIANA ===== */
@@ -606,10 +618,13 @@
       border-radius: var(--radius);
     }
     @media (max-width: 900px) {
-      .sobre-inner { grid-template-columns: 1fr; gap: 40px; }
-      .sobre-foto img { height: 380px; }
+      .sobre-inner { grid-template-columns: 1fr; gap: 32px; }
+      .sobre-foto img { height: 320px; object-position: top center; }
       .sobre-foto::after { display: none; }
-      .sobre { padding: 70px 20px; }
+      .sobre { padding: 60px 20px; }
+      .sobre-headline { font-size: clamp(24px, 6vw, 36px); }
+      .sobre-bio { font-size: 15px; }
+      .sobre-quote { font-size: 15px; }
     }
 
     /* ===== SERVIÇOS ===== */
@@ -734,11 +749,17 @@
       .servicos-grid { grid-template-columns: repeat(3, 1fr); }
     }
     @media (max-width: 768px) {
-      .servicos-grid { grid-template-columns: repeat(2, 1fr); }
-      .servicos { padding: 70px 20px; }
-      .section-header { margin-bottom: 40px; }
+      .servicos-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .servicos { padding: 60px 20px; }
+      .section-header { margin-bottom: 36px; }
+      .section-title { font-size: clamp(24px, 6vw, 36px); }
+      .servico-card-img { height: 160px; }
+      .servico-card-body { padding: 16px 16px 18px; }
+      .servico-nome { font-size: 12px; }
+      .servico-lista li { font-size: 11px; }
+      .servicos-cta { margin-top: 36px; }
     }
-    @media (max-width: 480px) {
+    @media (max-width: 400px) {
       .servicos-grid { grid-template-columns: 1fr; }
     }
 
@@ -832,7 +853,9 @@
     }
     @media (max-width: 600px) {
       .carrossel { grid-template-columns: 1fr; }
-      .depoimentos { padding: 70px 20px; }
+      .depoimentos { padding: 60px 20px; }
+      .depo-card { padding: 22px 20px; }
+      .depo-quote { font-size: 14px; }
     }
 
     /* ===== COMO FUNCIONA ===== */
@@ -913,11 +936,15 @@
       margin-top: 56px;
     }
     @media (max-width: 768px) {
-      .passos { grid-template-columns: 1fr; }
+      .passos { grid-template-columns: 1fr; gap: 0; }
       .passo-connector { display: none; }
-      .passo { padding: 20px; border-left: 2px solid var(--color-gold-border); text-align: left; }
-      .passo-num { margin: 0 0 12px; }
-      .comoFunciona { padding: 70px 20px; }
+      .passo { padding: 20px 20px 20px 24px; border-left: 2px solid var(--color-gold-border); text-align: left; margin-bottom: 4px; }
+      .passo-num { margin: 0 0 12px; width: 44px; height: 44px; font-size: 17px; }
+      .passo-titulo { font-size: 14px; }
+      .passo-desc { font-size: 13px; }
+      .comoFunciona { padding: 60px 20px; }
+      .comoFunciona-cta { margin-top: 40px; }
+      .comoFunciona-cta .btn-gold { width: 100%; max-width: 320px; text-align: center; }
     }
 
     /* ===== CTA FINAL ===== */
@@ -1061,10 +1088,13 @@
       font-weight: 300;
     }
     @media (max-width: 768px) {
-      .ctaFinal { padding: 70px 20px; }
+      .ctaFinal { padding: 60px 20px; }
+      .ctaFinal-headline { font-size: clamp(26px, 7vw, 40px); }
       .ctaFinal-enderecos { flex-direction: column; gap: 16px; }
+      .btn-whatsapp { width: 100%; max-width: 320px; justify-content: center; }
       .footer { padding: 32px 20px; }
-      .footer-inner { flex-direction: column; text-align: center; }
+      .footer-inner { flex-direction: column; text-align: center; gap: 16px; }
+      .footer-links { justify-content: center; }
     }
     /* ===== WHATSAPP FLUTUANTE ===== */
     .whatsapp-float {
@@ -1197,12 +1227,15 @@
     @media (max-width: 900px) {
       .galeria-grid { grid-template-columns: repeat(2, 1fr); }
       .galeria-item:first-child { grid-column: span 2; grid-row: span 1; }
-      .galeria-item:first-child img { min-height: 260px; }
-      .galeria { padding: 70px 20px; }
+      .galeria-item:first-child img { min-height: 240px; }
+      .galeria-item img { min-height: 160px; }
+      .galeria { padding: 60px 20px; }
+      .galeria-cta .btn-gold { width: 100%; max-width: 320px; text-align: center; }
     }
     @media (max-width: 480px) {
-      .galeria-grid { grid-template-columns: 1fr; }
-      .galeria-item:first-child { grid-column: span 1; }
+      .galeria-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .galeria-item:first-child { grid-column: span 2; }
+      .galeria-item img { min-height: 140px; }
     }
   </style>
 </head>
@@ -1346,7 +1379,7 @@
         </div>
 
         <div class="carroChefe-prazo fade-in fade-in-delay-3">
-          <div class="num">~45<br><span style="font-size:14px;">dias</span></div>
+          <div class="num">~45 <span style="font-size:18px;font-weight:700;">dias</span></div>
           <div class="desc">Resultado visível já nas primeiras semanas. Processo completo em aproximadamente 45 dias.</div>
         </div>
 
@@ -1806,6 +1839,21 @@
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function() { current = 0; init(); }, 50);
       });
+
+      // Touch/swipe support
+      var touchStartX = 0;
+      var touchEndX = 0;
+      carrossel.addEventListener('touchstart', function(e) {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      carrossel.addEventListener('touchend', function(e) {
+        touchEndX = e.changedTouches[0].screenX;
+        var diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 40) {
+          goTo(diff > 0 ? current + 1 : current - 1);
+          resetAutoplay();
+        }
+      }, { passive: true });
     })();
     // Nav scroll behavior
     const nav = document.getElementById('nav');
